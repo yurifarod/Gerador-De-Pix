@@ -1,4 +1,4 @@
-# PyPix Copia e Cola Generator
+# Gerador de PyPix Copia e Cola
 
 ### Como funciona?
 
@@ -22,3 +22,4 @@ Poderão ser usadas chaves do tipo:
 6. O campo "descrição" deverá ter no máximo 70 caracteres
 
 Evite o uso de símbolos e caracteres especiais!
+
