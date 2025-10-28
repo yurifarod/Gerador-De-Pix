@@ -3,7 +3,6 @@
 ### Como funciona?
 
 [![pypi](https://img.shields.io/pypi/v/pypix.svg)](https://pypi.org/project/pypix/)
-[![Build Status](https://travis-ci.com/dyohan9/python-pix.svg?branch=master)](https://travis-ci.com/dyohan9/python-pix)
 [![Python Version](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 
 
