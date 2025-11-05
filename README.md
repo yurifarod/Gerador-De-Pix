@@ -1,10 +1,9 @@
 # Gerador de PyPix Copia e Cola
 
-### Como funciona?
-
 [![pypi](https://img.shields.io/pypi/v/pypix.svg)](https://pypi.org/project/pypix/)
 [![Python Version](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 
+### Como funciona?
 
 Com uso da biblioteca instalável através de `pip install pypix` (https://pypi.org/project/pypix/). O intuito é facilitar a geração de códigos (QRCodes) PIX, seguindo as normativas do Banco Central, para o PIX Copia e Cola.
 
@@ -22,4 +21,5 @@ Poderão ser usadas chaves do tipo:
 6. O campo "descrição" deverá ter no máximo 70 caracteres
 
 Evite o uso de símbolos e caracteres especiais!
+
 
