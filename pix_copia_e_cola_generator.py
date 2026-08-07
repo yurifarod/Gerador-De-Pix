@@ -33,7 +33,11 @@ def retorna_chave_pix(chave, valor, funcionario, cidade, descricao):
     
     return pix
 
-df = pd.read_csv('files/dados_pagamento.csv', sep=';', dtype=str, quotechar='"')
+try:
+    df = pd.read_csv('files/dados_pagamento.csv', sep=';', dtype=str, quotechar='"')
+except:
+    print("Erro na leitura do arquivo")
+    input("Reveja a formatacao do arquivo, numeros em notação cientifica são um erro comum!")
 
 saida = [["Funcionario","Valor", "Descricao" ,"Chave_de_Pagamento"]]
 
@@ -45,7 +49,11 @@ for i in df.values:
     cidade = i[4]
     descricao = i[2]
     
-    pix = retorna_chave_pix(chave, valor, funcionario, cidade, descricao)
+    try:
+        pix = retorna_chave_pix(chave, valor, funcionario, cidade, descricao)
+    except:
+        print("Erro ao realizar o PIX de: %s"%funcionario)
+        input("Aperte qualquer tecla para continuar...")
     
     """Função principal"""
     
@@ -59,4 +67,9 @@ new_header = saida.iloc[0]
 saida = saida[1:]
 saida.columns = new_header
 
-saida.to_csv(output_file, index=False, sep=';', quotechar='"')
+try:
+    saida.to_csv(output_file, index=False, sep=';', quotechar='"')
+    input("Arquivo gerado com sucesso!")
+except:
+    print("Erro na escrita do arquivo final!")
+    input("Reveja a formatacao do arquivo, numeros em notação cientifica são um erro comum!")
